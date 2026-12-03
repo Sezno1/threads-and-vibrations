@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Threads and Vibrations · Grants Pass, Oregon</title>
+<meta name="description" content="A boutique in Grants Pass, Oregon: dresses, coats, cozy layers, beaded bracelets, crystals and gifts. 249 Rogue River Hwy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,50..100;1,9..144,300..800,50..100&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FFFCF7; --paper-2:#F7F0E6; --ink:#1E1915; --muted:#6A5E55;
+  --gold:#C49A3F; --gold-2:#E2C27A;
+  --cobalt:#2547A6; --scarlet:#D23A2C; --sun:#F2C230; --emerald:#1E8A5A; --blush:#F4D6CF;
+  --radius:22px; --shadow:0 24px 60px -24px rgba(40,25,10,.35), 0 6px 18px -8px rgba(40,25,10,.18);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper) url(images/plaster-tile.jpg) repeat; background-size:420px; color:var(--ink);
+  font:400 17px/1.6 "DM Sans",system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.serif{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(255,252,247,.78);border-bottom:1px solid rgba(30,25,21,.07)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:inline-block;padding:10px 0;font-family:Fraunces,serif;font-size:22px;font-weight:600;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.logo em{font-weight:400;color:var(--gold)}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.8;display:inline-block;padding:12px 2px}.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ink{background:var(--ink);color:#fff;box-shadow:0 10px 24px -10px rgba(30,25,21,.6)}
+.btn-line{border:1.5px solid rgba(30,25,21,.25)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-sm{padding:10px 18px;font-size:14px}
+.btn{white-space:nowrap}
+.btn .short{display:none}
+.ig-ico{width:18px;height:18px}
+
+/* hero */
+.hero{position:relative;padding:72px 0 96px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(images/hero-wall.jpg) right center/cover no-repeat;opacity:.9}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 30%,rgba(255,252,247,.55) 60%,rgba(255,252,247,.1))}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-family:Fraunces,serif;font-weight:400;font-size:clamp(48px,7vw,96px);line-height:.98;letter-spacing:-.03em;margin:18px 0 24px;font-variation-settings:"SOFT" 100,"opsz" 144}
+.hero h1 .v{font-style:italic;font-weight:500;background:linear-gradient(100deg,var(--cobalt),var(--emerald) 30%,var(--sun) 55%,var(--scarlet) 80%,var(--cobalt));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 9s ease-in-out infinite alternate;padding-right:.08em}
+@keyframes shimmer{to{background-position:100% 0}}
+.hero p.lede{font-size:20px;max-width:30ch;color:#3b322c}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid rgba(30,25,21,.1);padding:8px 16px 8px 10px;border-radius:999px;font-size:14px;font-weight:500;box-shadow:0 6px 18px -10px rgba(30,25,21,.3)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 0 rgba(30,138,90,.5);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(30,138,90,0)}100%{box-shadow:0 0 0 0 rgba(30,138,90,0)}}
+
+.collage{position:relative;aspect-ratio:1/1.02}
+.print{position:absolute;background:#fff;padding:10px 10px 12px;border-radius:6px;box-shadow:var(--shadow)}
+.print img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.p1{width:86%;right:0;top:4%;aspect-ratio:640/470;transform:rotate(2.2deg)}
+.p1 img{object-position:60% 55%}
+.p2{width:52%;left:0;bottom:2%;aspect-ratio:4/3.3;transform:rotate(-4deg)}
+.p2 img{object-position:55% 60%}
+.badge{position:absolute;left:4%;top:-2%;width:132px;height:132px;animation:spin 22s linear infinite}
+.badge-core{position:absolute;left:calc(4% + 41px);top:calc(-2% + 41px);width:50px;height:50px;border-radius:50%;background:var(--sun);display:grid;place-items:center;box-shadow:0 6px 18px -6px rgba(0,0,0,.35)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tape{position:absolute;width:96px;height:28px;background:rgba(242,194,48,.55);top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg);border-radius:2px}
+
+/* vibration line */
+.wave{display:block;width:100%;height:36px;overflow:hidden}
+.wave path{animation:wave 6s linear infinite}
+@keyframes wave{to{transform:translateX(-120px)}}
+
+/* marquee band */
+.band{position:relative;background:var(--cobalt) url(images/paint-band.jpg) center/cover;padding:26px 0;overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;background:rgba(20,16,12,.18)}
+.track{position:relative;display:flex;gap:18px;width:max-content;animation:marquee 38s linear infinite}
+.track span{font-family:Fraunces,serif;font-size:clamp(26px,3.4vw,40px);font-style:italic;color:#fff;background:rgba(20,16,12,.35);backdrop-filter:blur(3px);padding:6px 26px;border-radius:999px;white-space:nowrap;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.head h2{font-family:Fraunces,serif;font-weight:400;font-size:clamp(44px,6vw,80px);letter-spacing:-.03em;line-height:1}
+.head h2 em{color:var(--gold)}
+.head p{max-width:40ch;color:var(--muted);font-size:18px}
+
+.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:330px 330px;gap:18px}
+.tile{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--paper-2);box-shadow:0 18px 40px -26px rgba(40,25,10,.5)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,252,247,.92);backdrop-filter:blur(6px);padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px}
+.t-big{grid-row:span 2}
+.t-big img{object-position:50% 30%}
+.t-dress img{object-position:50% 35%}
+.t-rack img{object-position:45% 40%}
+.t-coats img{object-position:30% 55%}
+.t-hats img{object-position:45% 40%}
+
+/* vibrations */
+.vibes{position:relative;background:#F4F3F1 url(images/prism-light.jpg) left center/cover;overflow:hidden}
+.vibes::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.15),rgba(255,255,255,.55))}
+.vibes .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.vibes h2{font-family:Fraunces,serif;font-style:italic;font-weight:400;font-size:clamp(56px,8vw,112px);letter-spacing:-.03em;line-height:1.05;padding-bottom:.06em;background:linear-gradient(100deg,var(--cobalt),#7B4FB8 30%,var(--scarlet) 60%,var(--gold) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vibes p{font-size:19px;color:#3b322c;max-width:36ch;margin:22px 0 28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(255,255,255,.7);backdrop-filter:blur(6px);border:1px solid rgba(30,25,21,.1);padding:9px 16px;border-radius:999px;font-size:15px}
+.chip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:9px;vertical-align:1px}
+.arch{position:relative;border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 40px 80px -30px rgba(40,25,10,.55);outline:1.5px solid rgba(196,154,63,.6);outline-offset:12px}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:78% 50%}
+.arch-wrap{position:relative;padding:14px}
+.sparkle{position:absolute;color:var(--gold);animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25;transform:scale(.7) rotate(20deg)}}
+
+/* instagram */
+#instagram{background:var(--ink);color:#F6EFE6}
+#instagram .eyebrow{color:var(--gold-2)}
+#instagram .head h2 em{color:var(--gold-2)}
+#instagram .btn-line{border-color:rgba(246,239,230,.35)}
+#instagram .btn-line:hover{border-color:#fff}
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.ig-grid a{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;display:block}
+.ig-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s,filter .6s}
+.ig-grid a:hover img{transform:scale(1.07);filter:saturate(1.15)}
+.ig-grid a::after{content:"";position:absolute;inset:0;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+
+/* visit */
+.visit{background:var(--paper-2)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:stretch}
+.card{background:var(--paper);border-radius:var(--radius);padding:44px;box-shadow:0 18px 40px -28px rgba(40,25,10,.5);display:flex;flex-direction:column}
+.card h2{font-family:Fraunces,serif;font-weight:400;font-size:clamp(40px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:14px 0 26px}
+.row{display:flex;gap:16px;padding:18px 0;border-top:1px solid rgba(30,25,21,.09)}
+.row b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:2px}
+.row .ico{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--paper-2)}
+.tap{display:inline-block;padding:6px 0;margin:-6px 0}
+.todo{display:inline-block;border:1.5px dashed var(--gold);color:#8a6a24;padding:2px 10px;border-radius:8px;font-size:15px}
+.card .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:26px}
+.map{position:relative;border-radius:var(--radius);overflow:hidden;min-height:440px;box-shadow:0 18px 40px -28px rgba(40,25,10,.5);background:#e9e1d6 url(images/paint-band.jpg) center/cover}
+.map-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:rgba(30,25,21,.55);color:#fff;font-weight:600;text-decoration:none}
+.map-fallback span{background:rgba(30,25,21,.75);padding:14px 22px;border-radius:999px}
+.map iframe{position:relative;z-index:1}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:sepia(.25) saturate(.85) contrast(1.02)}
+
+footer{background:var(--ink);color:#d9d0c6;padding:64px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{font-size:34px;color:#fff}
+footer small{display:block;margin-top:40px;width:100%;opacity:.55;font-size:13px}
+
+.sample .short{display:none}
+.sample{position:fixed;right:16px;bottom:16px;z-index:30;background:rgba(30,25,21,.9);color:#fff;text-decoration:none;font-size:13px;padding:10px 16px;box-shadow:0 8px 24px -8px rgba(0,0,0,.4);border-radius:999px;backdrop-filter:blur(8px)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+@media (max-width:900px){
+  body{font-size:16px}
+  .nav ul{display:none}
+  .hero{padding:40px 0 70px}
+  .hero .wrap,.vibes .wrap,.visit .wrap{grid-template-columns:1fr;gap:44px}
+  .hero-bg::after{background:linear-gradient(180deg,var(--paper) 35%,rgba(255,252,247,.7))}
+  .collage{max-width:520px;width:100%;margin-inline:auto}
+  section{padding:80px 0}
+  .grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-auto-rows:240px}
+  .t-big{grid-column:span 2;grid-row:auto;height:420px}
+  .ig-grid{grid-template-columns:repeat(3,1fr)}
+  .card{padding:30px}
+  .vibes .arch-wrap{max-width:440px;margin-inline:auto;width:100%}
+  .map,.map iframe{min-height:320px}
+  footer .logo{font-size:28px}
+  section{padding:72px 0}
+  .head{margin-bottom:32px}
+  .tile .tag{left:10px;bottom:10px;font-size:13px;padding:7px 12px}
+  .card .ctas .btn{flex:1;justify-content:center}
+  .sample{right:auto;left:50%;transform:translateX(-50%);bottom:12px;font-size:13px;padding:9px 16px;white-space:nowrap}
+  .sample .long{display:none}.sample .short{display:inline}
+}
+@media (max-width:480px){
+  .logo{font-size:19px}
+  .pill{font-size:13px}
+  footer .logo{font-size:24px}
+  .hero p.lede{font-size:18px}
+}
+@media (max-width:370px){
+  .logo{font-size:17px}
+  .btn .long{display:none}.btn .short{display:inline}
+  .wrap{width:calc(100% - 32px)}
+  .grid{grid-auto-rows:200px}
+  .t-big{height:380px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Threads <em>and</em> Vibrations</a>
+    <ul>
+      <li><a href="#threads">Threads</a></li>
+      <li><a href="#vibrations">Vibrations</a></li>
+      <li><a href="#instagram">New in</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-ink btn-sm" href="#visit"><span class="long">Plan a visit</span><span class="short">Visit</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill rv"><span class="dot"></span>Now open · 249 Rogue River Hwy, Grants Pass</span>
+      <h1 class="rv d1">Good threads.<br><span class="v">Good vibrations.</span></h1>
+      <p class="lede rv d2">A Grants Pass boutique for dresses, coats and cozy layers, plus beaded bracelets, crystals and little gifts with good energy.</p>
+      <div class="ctas rv d3">
+        <a class="btn btn-ink" href="#visit">Come say hi
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn-line" href="#threads">See the racks</a>
+      </div>
+    </div>
+
+    <div class="collage rv d2" aria-label="Photos of the shop">
+      <figure class="print p1"><span class="tape"></span><img src="images/storefront.jpg" alt="The front door of Threads and Vibrations with a Now Open sign"></figure>
+      <figure class="print p2"><img src="images/coats.jpg" alt="Racks of coats and sweaters inside the shop"></figure>
+      <svg class="badge" viewBox="0 0 132 132" aria-hidden="true">
+        <defs><path id="c" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+        <circle cx="66" cy="66" r="64" fill="#1E1915"/>
+        <text font-family="DM Sans" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#F7F0E6"><textPath href="#c">NOW OPEN ✦ GRANTS PASS ✦ OREGON ✦</textPath></text>
+      </svg>
+      <div class="badge-core" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z" fill="#1E1915"/></svg></div>
+    </div>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true">
+  <div class="track">
+    <span>Dresses</span><span>Gowns</span><span>Coats</span><span>Sweaters</span><span>Hats</span><span>Bracelets</span><span>Crystals</span><span>Gifts</span>
+    <span>Dresses</span><span>Gowns</span><span>Coats</span><span>Sweaters</span><span>Hats</span><span>Bracelets</span><span>Crystals</span><span>Gifts</span>
+  </div>
+</div>
+
+<section id="threads">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow rv">The racks</span><h2 class="rv d1">Threads<em>.</em></h2></div>
+      <p class="rv d2">From an evening gown to a warm winter coat. Racks full of color and texture, ready to try on.</p>
+    </div>
+    <div class="grid">
+      <div class="tile t-big rv"><img src="images/gown.jpg" alt="A navy tulle gown with beaded shoulders on a rack of dresses"><span class="tag">Dresses &amp; gowns</span></div>
+      <div class="tile t-dress rv d1"><img src="images/dresses.jpg" alt="Red, gold and navy dresses on a rack"><span class="tag">Special occasions</span></div>
+      <div class="tile t-rack rv d2"><img src="images/gold-rack.jpg" alt="A round gold rack of bright clothing"><span class="tag">Bright &amp; playful</span></div>
+      <div class="tile t-coats rv d1"><img src="images/coats.jpg" alt="Coats and sweaters on gold racks"><span class="tag">Coats &amp; layers</span></div>
+      <div class="tile t-hats rv d2"><img src="images/hats.jpg" alt="Grey and red knit beanies with cat patches on corduroy pants"><span class="tag">Hats &amp; cozy</span></div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 18 Q30 2 60 18 T120 18 T180 18 T240 18 T300 18 T360 18 T420 18 T480 18 T540 18 T600 18 T660 18 T720 18 T780 18 T840 18 T900 18 T960 18 T1020 18 T1080 18 T1140 18 T1200 18 T1260 18 T1320 18 T1380 18 T1440 18 T1500 18 T1560 18" fill="none" stroke="#C49A3F" stroke-width="2"/>
+</svg>
+
+<section class="vibes" id="vibrations">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">The good energy</span>
+      <h2 class="rv d1">Vibrations</h2>
+      <p class="rv d2">Beaded bracelets, crystals and stones, candles and little gifts. Pick something for yourself, or for someone who could use a good day.</p>
+      <div class="chips rv d3">
+        <span class="chip"><i style="background:#F2C230"></i>Beaded bracelets</span>
+        <span class="chip"><i style="background:#2547A6"></i>Crystals &amp; stones</span>
+        <span class="chip"><i style="background:#D23A2C"></i>Candles</span>
+        <span class="chip"><i style="background:#1E8A5A"></i>Gifts</span>
+      </div>
+    </div>
+    <div class="arch-wrap rv d2">
+      <div class="arch"><img src="images/bracelets.jpg" alt="Beaded bracelets on wooden stands beside a carved Buddha head"></div>
+      <svg class="sparkle" style="left:-6px;top:22%" width="26" height="26" viewBox="0 0 24 24"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="currentColor"/></svg>
+      <svg class="sparkle" style="right:0;top:8%;animation-delay:1.1s" width="18" height="18" viewBox="0 0 24 24"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="currentColor"/></svg>
+      <svg class="sparkle" style="right:-10px;bottom:20%;animation-delay:2s" width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="currentColor"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="instagram">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow rv">Fresh from the shop</span><h2 class="rv d1">Follow <em>along</em></h2></div>
+      <a class="btn btn-line rv d2" href="https://www.instagram.com/threadsandvibrations/" target="_blank" rel="noopener">
+        <svg class="ig-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@threadsandvibrations</a>
+    </div>
+    <div class="ig-grid">
+      <a class="rv" href="https://www.instagram.com/p/DgV3h9hSFet/" target="_blank" rel="noopener"><img src="images/bracelets.jpg" alt="New bras and beaded bracelets on a table"></a>
+      <a class="rv d1" href="https://www.instagram.com/p/Df0InycGaE3/" target="_blank" rel="noopener"><img src="images/storefront.jpg" alt="The shop's front door with a Now Open sign" style="object-position:60% 50%"></a>
+      <a class="rv d2" href="https://www.instagram.com/p/Df5ib-vGXSA/" target="_blank" rel="noopener"><img src="images/gown.jpg" alt="A navy gown"></a>
+      <a class="rv d1" href="https://www.instagram.com/p/Dfz7VlWAD5A/" target="_blank" rel="noopener"><img src="images/hats.jpg" alt="Knit beanies with cat patches"></a>
+      <a class="rv d2" href="https://www.instagram.com/p/Dfz6Vl7vcIN/" target="_blank" rel="noopener"><img src="images/coats.jpg" alt="Coats inside the shop" style="object-position:62% 50%"></a>
+      <a class="rv d3" href="https://www.instagram.com/p/Dfkss9MShDu/" target="_blank" rel="noopener"><img src="images/dog.jpg" alt="A sleepy dog riding in the car"></a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="card rv">
+      <span class="eyebrow">Visit the shop</span>
+      <h2>Come <em class="serif" style="color:var(--gold)">say hi.</em></h2>
+      <div class="row"><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <div><b>Address</b>249 Rogue River Hwy<br>Grants Pass, Oregon 97527</div></div>
+      <div class="row"><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><b>Hours</b><span class="todo">Your hours go here</span></div></div>
+      <div class="row"><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span>
+        <div><b>Instagram</b><a class="tap" href="https://www.instagram.com/threadsandvibrations/" target="_blank" rel="noopener">@threadsandvibrations</a></div></div>
+      <div class="ctas">
+        <a class="btn btn-ink" href="https://www.google.com/maps/dir/?api=1&destination=249+Rogue+River+Hwy,+Grants+Pass,+OR+97527" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-line" href="https://www.instagram.com/threadsandvibrations/" target="_blank" rel="noopener">Message us</a>
+      </div>
+    </div>
+    <div class="map rv d1">
+      <a class="map-fallback" href="https://www.google.com/maps/search/?api=1&query=249+Rogue+River+Hwy,+Grants+Pass,+OR+97527" target="_blank" rel="noopener"><span>Open the map: 249 Rogue River Hwy</span></a>
+      <iframe title="Map to Threads and Vibrations" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=249+Rogue+River+Hwy,+Grants+Pass,+OR+97527&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">Threads <em>and</em> Vibrations</a>
+    <div>249 Rogue River Hwy · Grants Pass, Oregon</div>
+    <small>© 2026 Threads and Vibrations</small>
+  </div>
+</footer>
+
+<a class="sample" href="styles.html"><span class="long">Sample website by Connor · <u>See 4 other styles</u></span><span class="short">Sample by Connor · <u>Other styles</u></span></a>
+
+<script>
+(() => {
+  const els = document.querySelectorAll('.rv');
+  if (navigator.webdriver || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(e => io.observe(e));
+})();
+</script>
+</body>
+</html>
